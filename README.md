@@ -2,7 +2,12 @@
 
 A home screen for LG TVs, for [Glasshouse](https://github.com/rorygallagher2024/glasshouse).
 
-![Silk: dark silk lit red for YouTube, above a curved row of app logos](preview.jpg)
+![Silk in motion: moving along YouTube, Plex, Stremio and Spotify, then opening Spotify](docs/tour.webp)
+
+| | | |
+|---|---|---|
+| ![Silk on YouTube](docs/still-1.jpg) | ![Silk on Spotify](docs/still-2.jpg) | ![Silk opening Spotify](docs/still-3.jpg) |
+| On YouTube | On Spotify | Opening Spotify |
 
 Folds of dark silk, lit in the colours of the app you're on. Move to another app and a wave of its colour runs through the cloth; open one and its logo comes forward while the silk dims.
 
