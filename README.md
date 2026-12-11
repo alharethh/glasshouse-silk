@@ -2,7 +2,7 @@
 
 A home screen for LG TVs, for [Glasshouse](https://github.com/rorygallagher2024/glasshouse).
 
-![Silk in motion: moving along YouTube, Plex, Stremio and Spotify, then opening Spotify](docs/tour.webp)
+**[▶ Try it live in your browser](https://alharethh.github.io/glasshouse-silk/)** — the real thing, with example apps. Arrow keys move, Enter opens, Esc goes back.
 
 | | | |
 |---|---|---|
@@ -15,7 +15,7 @@ It shows the apps on your own TV, in the order you set in Glasshouse, and works 
 
 ## Try it first
 
-Open `index.html` in a computer's browser. It shows well-known streaming apps as an example. Arrow keys move, Enter opens, Esc goes back. On a TV, it shows only the apps that TV has.
+[Open it in your browser](https://alharethh.github.io/glasshouse-silk/), or open `index.html` from the repo. It shows well-known streaming apps as an example. Arrow keys move, Enter opens, Esc goes back. On a TV, it shows only the apps that TV has.
 
 ## Install
 
