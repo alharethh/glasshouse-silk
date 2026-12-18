@@ -1,5 +1,7 @@
 # Silk
 
+[![Downloads](https://img.shields.io/github/downloads/alharethh/glasshouse-silk/total?label=downloads&color=2ea043)](https://github.com/alharethh/glasshouse-silk/releases)
+
 A home screen for LG TVs, for [Glasshouse](https://github.com/rorygallagher2024/glasshouse).
 
 **[▶ Try it live in your browser](https://alharethh.github.io/glasshouse-silk/)** — the real thing, with example apps. Arrow keys move, Enter opens, Esc goes back.
